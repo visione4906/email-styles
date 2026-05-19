@@ -1,0 +1,18 @@
+Your sign-in link is inside. Expires in 15 minutes.
+
+Your Brand
+
+SIGN IN
+
+Your dashboard is ready.
+
+Tap the button below to sign in. No password, no reset flows, no shared credentials. The link verifies you on this device and keeps you signed in for 30 days.
+
+Sign in to my dashboard
+
+Link expires in 15 minutes. If you did not ask for this, ignore the email and no session will be created.
+
+If the button does not work, copy and paste this link into your browser:
+https://example.com/auth?token=DEMO
+
+Your Brand · What you do, in one short line. · example.com
