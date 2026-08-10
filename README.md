@@ -56,6 +56,29 @@ text = text_fallback(html)
 # resend.Emails.send({"from": "...", "to": [...], "html": html, "text": text, ...})
 ```
 
+## Verify it works
+
+Standard library only. Clone it and run the demo:
+
+```bash
+python demo.py
+```
+
+Expected output:
+
+```
+wrote previews\welcome.html (4737 bytes html, 560 bytes text)
+wrote previews\monthly-summary.html (8354 bytes html, 644 bytes text)
+wrote previews\playback.html (7917 bytes html, 631 bytes text)
+wrote previews\cancellation.html (4511 bytes html, 573 bytes text)
+
+Done. Open the previews/ folder to view the rendered emails.
+```
+
+Four HTML files and four plain-text alternatives land in `previews/`. Open any
+of them in a browser to see the rendered email. If the byte counts differ, a
+component changed - that is the point of checking them.
+
 ## How the components compose
 
 `wrap_email` is the outer shell. Everything else returns a string of HTML — usually a single `<tr>` row in the inner 600px-wide layout table — and you pass a list of those strings to `wrap_email` as `body_blocks`. The order in the list is the order in the email.
